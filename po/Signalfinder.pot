@@ -322,3 +322,6 @@ msgstr ""
 #: plugin.py:1003
 msgid "This image not support multistream!"
 msgstr ""
+
+msgid "Scan settings"
+msgstr ""
