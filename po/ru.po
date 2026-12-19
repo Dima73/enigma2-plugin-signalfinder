@@ -322,3 +322,6 @@ msgstr "список мультисканирования пуст!"
 #: plugin.py:1003
 msgid "This image not support multistream!"
 msgstr "Этот имидж не поддерживает multistream!"
+
+msgid "Scan settings"
+msgstr "Настройки сканирования"

@@ -322,3 +322,6 @@ msgstr "daugiatikslo nuskaitymo sąrašas tuščias!"
 #: plugin.py:1003
 msgid "This image not support multistream!"
 msgstr "Šis imidžas nepalaiko multistream!"
+
+msgid "Scan settings"
+msgstr "Skenavimo nustatymai"

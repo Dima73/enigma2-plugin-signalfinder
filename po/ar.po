@@ -322,3 +322,6 @@ msgstr "قائمة البحث المتعدد فارغة!"
 #: plugin.py:1003
 msgid "This image not support multistream!"
 msgstr "هذه الصورة لا تدعم البث المتعدد (multistream)!"
+
+msgid "Scan settings"
+msgstr "إعدادات البحث"
